@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Exemplos de tags adicionais para formulário</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Informações pessoais</legend>
+            <label for="nome">Nome completo: </label>
+            <input type="text" id="nome" name="nome"
+            placeholder="Ex: Maria Joaquina"
+            required>
+            <label for="email">Email: </label>
+            <input type="email" id="email" name="email"
+            placeholder="Ex: user@domain.com"
+            required>
+        </fieldset>
+        <fieldset>
+            <legend>Preferências</legend>
+            <label for="profissoes">Profissão</label>
+            <input list="profissao" id="profissao" 
+            name="profissao" placeholder="Ex: Analista
+            de dados" required>
+            <datalist id="profissoes">
+                <option value="Programador Front-End">
+                <option value="Web Designer">
+                <option value="Desenvolvedor de Software">
+            </datalist>
+        </fieldset>
+
+    </form>
+    
+</body>
+</html>

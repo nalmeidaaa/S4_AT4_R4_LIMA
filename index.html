@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Formulário de Inscrição para Workshop de Desenvolvimento Web -->
+    <header>
+        <h1>Formulário de Inscrição para Workshop de Desenvolvimento Web</h1>
+    </header>
+    <br>
+    <action="#" method="post">
+        <fieldset> <!-- Essa tag cria uma "caixinha" -->
+            <legend>Informações pessoais</legend> <!-- Esse legend faz um mini título na caixa -->
+
+            <label for="nome">Nome Completo: </label> <!-- Esse label está relacionado ao input de id nome -->
+            <input type="text" name="nome" id="nome" placeholder="Digite seu nome completo" autocomplete="off"
+                maxlength="100" required>
+            <label for="telefone">Telefone:</label> <!-- Esse label está relacionado ao input de id telefone -->
+            <input type="tel" id="telefone" name="telefone" placeholder="Ex: (xx)xxxx-xxxx"
+                pattern="^\(\d{2}\)\S\d{4,5}-\d{4}$" title="Seu telefone deve ter 11 DÍGITOS!" maxlength="14" required>
+            <label for="cpf">CPF: </label> <!-- Esse label está relacionado ao input de id cpf -->
+            <input type="text" id="cpf" name="cpf" maxlength="14" pattern="^\d{3}\.\d{3}\.\d{3}-\d{2}$"
+                title="Formato: 000.000.000-00">
+
+<!-- 
+Explicação de cada atributo:
+placeholder: Mostra um texto de exemplo
+maxlength: define o tamanho máximo de caracteres para serem inseridos
+-->
+
+
+            <label for="faixa">Estado:</label>
+            <select id="faixa" name="faixa" required>
+                <option value="">Selecione...</option>
+                <option value="AC">AC</option>
+                <option value="AL">AL</option>
+                <option value="AP">AP</option>
+                <option value="AM">AM</option>
+                <option value="BA">BA</option>
+                <option value="CE">CE</option>
+                <option value="DF">DF</option>
+                <option value="ES">ES</option>
+                <option value="GO">GO</option>
+                <option value="MA">MA</option>
+                <option value="MT">MT</option>
+                <option value="MS">MS</option>
+                <option value="MG">MG</option>
+                <option value="PA">PA</option>
+                <option value="PB">PB</option>
+                <option value="PR">PR</option>
+                <option value="PE">PE</option>
+                <option value="PI">PI</option>
+                <option value="RJ">RJ</option>
+                <option value="RN">RN</option>
+                <option value="RS">RS</option>
+                <option value="RO">RO</option>
+                <option value="RR">RR</option>
+                <option value="SC">SC</option>
+                <option value="SP">SP</option>
+                <option value="SE">SE</option>
+                <option value="TO">TO</option>
+            </select>
+
+            <label for="cidade">Cidade: </label>
+            <input type="text" id="cidade" name="cidade" placeholder="Ex: Rio de fevereiro" required>
+
+            <label for="faixa">Faixa Etária:</label>
+            <select id="faixa" name="faixa" required>
+                <option value="">Selecione...</option>
+                <option value="menor18">Menor de 18</option>
+                <option value="18a30">18 a 30 anos</option>
+                <option value="31a50">31 a 50 anos</option>
+                <option value="50mais">Acima de 50</option>
+            </select>
+
+        </fieldset>
+
+        <fieldset>
+            <p>Área de interesse</p>
+            <label for="bancodados">Banco de dados</label>
+            <input type="checkbox" id="bancodados" name="interesse" required><br>
+            <label for="webdesign">Design Web</label>
+            <input type="checkbox" id="webdesign" name="interesse" required><br>
+            <label for="backend">Backend</label>
+            <input type="checkbox" id="backend" name="interesse" required><br>
+        </fieldset>
+
+        <fieldset>
+            <label for="upload">Documento de identidade:</label>
+            <input type="file" id="upload" name="EnviarArquivo">
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+        </form>
+
+</body>
+
+</html>
